@@ -1,0 +1,14 @@
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Cache-Control: no-cache
+  X-Hosting-Source: cloudflare-worker-assets
+
+/assets/css/site-*.css
+  Cache-Control: public, max-age=31536000, immutable
+
+/assets/images/*
+  Cache-Control: public, max-age=86400
+
+/photos/*
+  Cache-Control: public, max-age=86400
